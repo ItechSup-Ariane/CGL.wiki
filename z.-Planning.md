@@ -1,4 +1,7 @@
 # Planning
+
+_Planning établi à titre informatif_
+
 * 28 septembre
   * Général : répartition des groupes, prise en main et installation des différents outils
   * GUI : Début de réflexion sur les différents écrans nécessaires
