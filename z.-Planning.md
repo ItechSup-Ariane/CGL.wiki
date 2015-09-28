@@ -2,38 +2,38 @@
 
 _Planning établi à titre informatif_
 
-* 28 septembre
+* **28 septembre**
   * Général : répartition des groupes, prise en main et installation des différents outils
   * GUI : Début de réflexion sur les différents écrans nécessaires
-* 5 octobre
+* **5 octobre**
   * GUI : Définition des différents écrans nécessaires
   * Business : 
   * DAO : Configuration de hibernate
-* 12 octobre
+* **12 octobre**
   * GUI
   * Business
   * DAO : Configuration de hibernate
-* 19 octobre
+* **19 octobre**
   * GUI
   * Business
   * DAO : Création des tables
-* 26 octobre
+* **26 octobre**
   * GUI
   * Business
   * DAO
-* 2 novembre
+* **2 novembre**
   * GUI
   * Business
   * DAO : Corentin Vacances ?
-* 9 novembre
+* **9 novembre**
   * GUI
   * Business
   * DAO
-* 16 novembre
+* **16 novembre**
   * GUI
   * Business
   * DAO
-* 23 novembre
+* **23 novembre**
   * GUI
   * Business
   * DAO
