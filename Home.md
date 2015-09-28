@@ -9,12 +9,13 @@ Projet de client lourd dans le cadre de nos études
 * Outils : Eclipse (version Mars)
 * Moteur de production : Maven
 * Architecture : x-tiers
-* Repository : https://github.com/ItechSup-Ariane/CGL
+* Repository : [CGL] (https://github.com/ItechSup-Ariane/CGL "lien vers le repository")
 * Nom du projet : CGL
 
 ### Durée du projet 
-* 8 ½ journées
+* 8 demi-journées
 * Fin du projet : 30 novembre
+* [Planning] (https://github.com/ItechSup-Ariane/CGL/wiki/z.-Planning "lien vers le planning")
 
 ### Répartition équipe
 * GUI
