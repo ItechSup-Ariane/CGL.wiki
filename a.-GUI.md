@@ -1,5 +1,9 @@
 # GUI
 
+## ToDo
+- [ ] Réflexion sur les différents écrans
+- [ ] Création des écrans
+
 ## Planning
 
 _Planning établi à titre informatif_
