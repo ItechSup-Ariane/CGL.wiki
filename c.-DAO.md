@@ -1,0 +1,18 @@
+# DAO
+## Planning
+_Planning établi à titre informatif_
+
+* 28 septembre
+  * Général : répartition des groupes, prise en main et installation des différents outils
+* 5 octobre
+  * Configuration de hibernate
+* 12 octobre
+  * Configuration de hibernate
+* 19 octobre
+  * Création des tables
+* 26 octobre
+* 2 novembre
+  * Corentin Vacances ?
+* 9 novembre
+* 16 novembre
+* 23 novembre
