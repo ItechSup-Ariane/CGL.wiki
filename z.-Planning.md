@@ -8,32 +8,32 @@ _Planning établi à titre informatif_
 * 5 octobre
   * GUI : Définition des différents écrans nécessaires
   * Business : 
-  * DA : Configuration de hibernate
+  * DAO : Configuration de hibernate
 * 12 octobre
   * GUI
   * Business
-  * DA : Configuration de hibernate
+  * DAO : Configuration de hibernate
 * 19 octobre
   * GUI
   * Business
-  * DA : Création des tables
+  * DAO : Création des tables
 * 26 octobre
   * GUI
   * Business
-  * DA
+  * DAO
 * 2 novembre
   * GUI
   * Business
-  * DA : Corentin Vacances ?
+  * DAO : Corentin Vacances ?
 * 9 novembre
   * GUI
   * Business
-  * DA
+  * DAO
 * 16 novembre
   * GUI
   * Business
-  * DA
+  * DAO
 * 23 novembre
   * GUI
   * Business
-  * DA
+  * DAO
