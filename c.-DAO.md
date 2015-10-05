@@ -9,8 +9,9 @@ _Planning établi à titre informatif_
 * 12 octobre
   * Configuration de hibernate
 * 19 octobre
-  * Création des tables
+  * Création des tables et des méthodes de requêtage
 * 26 octobre
+  * Création des tables et des méthodes de requêtage
 * 2 novembre
   * Corentin Vacances ?
 * 9 novembre
