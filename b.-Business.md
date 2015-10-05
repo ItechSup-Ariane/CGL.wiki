@@ -1,5 +1,9 @@
 # Business
 
+## ToDo
+- [ ] Création des différentes classes et méthode
+- [ ] Récupération et intégration des méthodes de requêtage définies par la partie DA
+
 ## Planning
 
 _Planning établi à titre informatif_
