@@ -24,7 +24,7 @@ _Planning établi à titre informatif_
 * **26 octobre**
   * GUI : Gestion des événements
   * Business : Récupération et intégration des méthodes de requêtage définies par la partie DA
-  * Vacances : Corentin Vacances - Thomas Dalla Francesca
+  * Vacances : Corentin Champion - Thomas Dalla Francesca
 * **2 novembre**
   * GUI : Gestion des événements
   * Business : Récupération et intégration des méthodes de requêtage définies par la partie DA
@@ -34,7 +34,7 @@ _Planning établi à titre informatif_
   * GUI : Finalisation
   * Business : Finalisation
   * DAO : Finalisation
-  * Vacances : Corentin Vacances - Thomas Dalla Francesca
+  * Vacances : Corentin Champion - Thomas Dalla Francesca
 * **16 novembre**
   * Mise en commun du code
 * **23 novembre**
