@@ -7,7 +7,7 @@ Projet de client lourd dans le cadre de nos études
 * DA : [Hibernate] (http://hibernate.org/orm/documentation/5.0/ "lien vers la doc")
 * BDD : SQLite
 * Outils : Eclipse (version Mars)
-* Moteur de production : Maven
+* Moteur de production : [Maven] (https://maven.apache.org/ "lien vers la doc")
 * Architecture : x-tiers
 * Repository : [CGL] (https://github.com/ItechSup-Ariane/CGL "lien vers le repository")
 * Nom du projet : CGL
