@@ -1,4 +1,11 @@
 # DAO
+## ToDo
+- [x] Configuration de hibernate
+- [ ] Création des tables
+- [ ] Création des méthodes de requêtage
+- [ ] Mise en commun du code
+- [ ] Correction des bugs
+
 ## Planning
 _Planning établi à titre informatif_
 
