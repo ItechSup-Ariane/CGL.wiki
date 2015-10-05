@@ -11,11 +11,11 @@ _Planning établi à titre informatif_
 * 19 octobre
   * Création des tables et des méthodes de requêtage
 * 26 octobre
-  * Corentin Vacances 
+  * Vacances 
 * 2 novembre
   * Finalisation
 * 9 novembre
-  * Corentin Vacances ?
+  * Vacances ?
 * 16 novembre
   * Mise en commun du code
 * 23 novembre
