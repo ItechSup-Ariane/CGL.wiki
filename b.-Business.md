@@ -11,8 +11,11 @@ _Planning établi à titre informatif_
 * 12 octobre
 * 19 octobre
 * 26 octobre
+  * Récupération et intégration des méthodes de requêtage définies par la partie DA
 * 2 novembre
+  * Récupération et intégration des méthodes de requêtage définies par la partie DA
 * 9 novembre
+  * Finalisation
 * 16 novembre
   * Mise en commun du code
 * 23 novembre
