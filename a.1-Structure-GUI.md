@@ -21,6 +21,7 @@
 ### Gestion Personnes (+ création)
     1. Physiques
        + id
+       + num adhérent
        + nom
        + prénom
        + statut
@@ -34,6 +35,7 @@
        - Création/Suppression Personne Physique
     2. Morales
        + id
+       + num adhérent
        + raison sociale
        + statut
        + état
