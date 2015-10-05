@@ -20,15 +20,15 @@ _Planning établi à titre informatif_
 * **26 octobre**
   * GUI
   * Business
-  * DAO
+  * DAO : Corentin Vacances
 * **2 novembre**
   * GUI
   * Business
-  * DAO : Corentin Vacances ?
+  * DAO
 * **9 novembre**
   * GUI
   * Business
-  * DAO
+  * DAO : Corentin Vacances ?
 * **16 novembre**
   * GUI
   * Business
