@@ -9,7 +9,9 @@ _Planning établi à titre informatif_
 * 5 octobre
   * Début de création des différentes classes et méthodes en respectant les conventions et les intitulés définis par Thomas DF
 * 12 octobre
+  * Création des différentes classes et méthodes
 * 19 octobre
+  * Création des différentes classes et méthodes
 * 26 octobre
   * Récupération et intégration des méthodes de requêtage définies par la partie DA
 * 2 novembre
