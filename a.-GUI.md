@@ -1,7 +1,7 @@
 # GUI
 
 ## ToDo
-- [ ] Réflexion sur les différents écrans
+- [x] Réflexion sur les différents écrans
 - [ ] Création des écrans
 - [ ] Utilisation des différentes classes et méthodes fournies par la partie Business
 
