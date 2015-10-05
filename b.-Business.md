@@ -14,4 +14,6 @@ _Planning établi à titre informatif_
 * 2 novembre
 * 9 novembre
 * 16 novembre
+  * Mise en commun du code
 * 23 novembre
+  * Correction des bugs
