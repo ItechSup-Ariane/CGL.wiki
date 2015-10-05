@@ -17,6 +17,12 @@ _Planning établi à titre informatif_
   * GUI : Début de réflexion sur les différents écrans nécessaires
 * 5 octobre
   * Définition des différents écrans nécessaires
+    * Gestion Adhésions
+    * Gestion Bailleurs
+    * Gestion Personnes
+    * Gestion Tarifs
+    * Gestion Unions
+    * Statistiques
 * 12 octobre
   * Création des écrans
 * 19 octobre
