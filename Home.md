@@ -26,7 +26,7 @@ Projet de client lourd dans le cadre de nos études
   * Antoine Le Peutrec
   * Pierre Fréneau
 * DA
-  * Corentin Champion
+  * [Corentin Champion] (https://github.com/CorentinChn)
 * Référent technique
   * Thomas Dalla France
 * Chef d’équipe 
