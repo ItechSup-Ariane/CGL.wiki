@@ -15,6 +15,7 @@ _Planning établi à titre informatif_
 * 2 novembre
   * Corentin Vacances ?
 * 9 novembre
+  * Finalisation
 * 16 novembre
   * Mise en commun du code
 * 23 novembre
