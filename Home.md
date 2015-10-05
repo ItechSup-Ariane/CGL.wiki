@@ -6,7 +6,7 @@ Projet de client lourd dans le cadre de nos études
 * Business : [Spring] (https://spring.io/docs "lien vers la doc")
 * DA : [Hibernate] (http://hibernate.org/orm/documentation/5.0/ "lien vers la doc")
 * BDD : [SQLite] (https://www.sqlite.org/ "lien vers la doc")
-* Outils : Eclipse (version Mars)
+* Outils : [Eclipse] (https://eclipse.org/ "lien vers la doc") (version Mars)
 * Moteur de production : [Maven] (https://maven.apache.org/ "lien vers la doc")
 * Architecture : x-tiers
 * Repository : [CGL] (https://github.com/ItechSup-Ariane/CGL "lien vers le repository")
