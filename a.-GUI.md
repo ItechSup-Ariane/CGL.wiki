@@ -15,9 +15,15 @@ _Planning établi à titre informatif_
 * 5 octobre
   * Définition des différents écrans nécessaires
 * 12 octobre
+  * Création des écrans
 * 19 octobre
+  * Création des écrans
 * 26 octobre
+  * Gestion des événements
 * 2 novembre
+  * Gestion des évènements
 * 9 novembre
 * 16 novembre
+  * Mise en commun du code
 * 23 novembre
+  * Correction des bugs
