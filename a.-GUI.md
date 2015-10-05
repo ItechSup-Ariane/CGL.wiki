@@ -23,6 +23,7 @@ _Planning établi à titre informatif_
 * 2 novembre
   * Gestion des évènements
 * 9 novembre
+  * Gestion des évènements
 * 16 novembre
   * Mise en commun du code
 * 23 novembre
