@@ -5,15 +5,16 @@ _Planning établi à titre informatif_
 * **28 septembre**
   * Général : répartition des groupes, prise en main et installation des différents outils
   * GUI : Début de réflexion sur les différents écrans nécessaires
+  * DAO : Configuration de hibernate
 * **5 octobre**
   * GUI : Définition des différents écrans nécessaires
   * Business : Début de création des différentes classes et méthodes
-  * DAO : Configuration de hibernate
+  * DAO : Réflexion sur les actions à mener pour les requêtes
   * RT : Création de la doc sur Checklist, création des conventions de nommage
 * **12 octobre**
   * GUI
   * Business
-  * DAO : Configuration de hibernate
+  * DAO
   * RT
 * **19 octobre**
   * GUI
