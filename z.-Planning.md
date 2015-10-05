@@ -40,12 +40,6 @@ _Planning établi à titre informatif_
   * RT
   * Vacances : Corentin Vacances - Thomas Dalla Francesca
 * **16 novembre**
-  * GUI
-  * Business
-  * DAO
-  * RT
+  * Mise en commun du code
 * **23 novembre**
-  * GUI
-  * Business
-  * DAO
-  * RT
+  * Correction des bugs
