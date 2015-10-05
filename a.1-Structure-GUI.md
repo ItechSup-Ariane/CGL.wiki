@@ -5,15 +5,15 @@
 ## Menu : 
 
 ### Gestion Unions (+ création)
-+ id
-+ echellon
-+ tel
-+ raison sociale
-+ adresse complète
-+ siège
-  + id
-  + adresse
-  + cp
+    + id
+    + echellon
+    + tel
+    + raison sociale
+    + adresse complète
+    + siège
+      + id
+      + adresse
+      + cp
 
 - Création / modification / suppression de l'union.
 - Rattacher une union à une union.
@@ -73,9 +73,9 @@
 - Suppression
 
 ### Gestion Tarifs (+ création)
-+ libelle
-+ tarif
-+ année
+    + libelle
+    + tarif
+    + année
 
 - Mise à jour quote part
 - Affichage des informations sur les quotes parts
