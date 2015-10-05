@@ -20,15 +20,18 @@ _Planning établi à titre informatif_
 * **26 octobre**
   * GUI
   * Business
-  * DAO : Corentin Vacances
+  * DAO : 
+  * Vacances : Corentin Vacances - Thomas Dalla Francesca
 * **2 novembre**
   * GUI
   * Business
   * DAO
+  * Vacances : Thomas Dalla Francesca
 * **9 novembre**
   * GUI
   * Business
-  * DAO : Corentin Vacances ?
+  * DAO
+  * Vacances : Corentin Vacances - Thomas Dalla Francesca
 * **16 novembre**
   * GUI
   * Business
