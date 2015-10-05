@@ -15,4 +15,6 @@ _Planning établi à titre informatif_
   * Corentin Vacances ?
 * 9 novembre
 * 16 novembre
+  * Mise en commun du code
 * 23 novembre
+  * Correction des bugs
