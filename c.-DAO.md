@@ -7,7 +7,7 @@ _Planning établi à titre informatif_
 * 5 octobre
   * Configuration de hibernate
 * 12 octobre
-  * Configuration de hibernate
+  * Création des tables et des méthodes de requêtage
 * 19 octobre
   * Création des tables et des méthodes de requêtage
 * 26 octobre
