@@ -10,12 +10,12 @@ _Planning établi à titre informatif_
   * GUI : Définition des différents écrans nécessaires
   * Business : Début de création des différentes classes et méthodes
   * DAO : Réflexion sur les actions à mener pour les requêtes
-  * RT : Création de la doc sur Checklist, création des conventions de nommage
+  * RT : Création de la doc sur Checklist, création des conventions de nommage, Création de la documentation pour Maven
 * **12 octobre**
   * GUI : Création des écrans
   * Business : Création des différentes classes et méthodes
   * DAO : Création des tables et des méthodes de requêtage
-  * RT
+  * RT : Création de la documentation pour Maven, Création de la méthodologie de travail
 * **19 octobre**
   * GUI : Création des écrans
   * Business : Création des différentes classes et méthodes
@@ -24,20 +24,16 @@ _Planning établi à titre informatif_
 * **26 octobre**
   * GUI : Gestion des événements
   * Business : Récupération et intégration des méthodes de requêtage définies par la partie DA
-  * DAO : Création des tables et des méthodes de requêtage
-  * RT
   * Vacances : Corentin Vacances - Thomas Dalla Francesca
 * **2 novembre**
   * GUI : Gestion des événements
   * Business : Récupération et intégration des méthodes de requêtage définies par la partie DA
-  * DAO
-  * RT
+  * DAO : Finalisation
   * Vacances : Thomas Dalla Francesca
 * **9 novembre**
   * GUI : Finalisation
   * Business : Finalisation
   * DAO : Finalisation
-  * RT
   * Vacances : Corentin Vacances - Thomas Dalla Francesca
 * **16 novembre**
   * Mise en commun du code
