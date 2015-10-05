@@ -12,31 +12,31 @@ _Planning établi à titre informatif_
   * DAO : Réflexion sur les actions à mener pour les requêtes
   * RT : Création de la doc sur Checklist, création des conventions de nommage
 * **12 octobre**
-  * GUI
-  * Business
-  * DAO
+  * GUI : Création des écrans
+  * Business : Création des différentes classes et méthodes
+  * DAO : Création des tables et des méthodes de requêtage
   * RT
 * **19 octobre**
-  * GUI
-  * Business
-  * DAO : Création des tables
+  * GUI : Création des écrans
+  * Business : Création des différentes classes et méthodes
+  * DAO : Création des tables et des méthodes de requêtage
   * RT
 * **26 octobre**
-  * GUI
-  * Business
-  * DAO
+  * GUI : Gestion des événements
+  * Business : Récupération et intégration des méthodes de requêtage définies par la partie DA
+  * DAO : Création des tables et des méthodes de requêtage
   * RT
   * Vacances : Corentin Vacances - Thomas Dalla Francesca
 * **2 novembre**
-  * GUI
-  * Business
+  * GUI : Gestion des événements
+  * Business : Récupération et intégration des méthodes de requêtage définies par la partie DA
   * DAO
   * RT
   * Vacances : Thomas Dalla Francesca
 * **9 novembre**
-  * GUI
-  * Business
-  * DAO
+  * GUI : Finalisation
+  * Business : Finalisation
+  * DAO : Finalisation
   * RT
   * Vacances : Corentin Vacances - Thomas Dalla Francesca
 * **16 novembre**
