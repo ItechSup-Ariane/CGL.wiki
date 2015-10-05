@@ -19,17 +19,17 @@ Projet de client lourd dans le cadre de nos études
 
 ### Répartition équipe
 * GUI
-  * Thomas Philippe
-  * Nathan Abdelaziz
-  * Maxime Couteau
+  * [Thomas Philippe] (https://github.com/tomphi)
+  * [Nathan Abdelaziz] (https://github.com/NathanAbdelaziz)
+  * [Maxime Couteau] (https://github.com/Mcouteau)
 * Business
-  * Antoine Le Peutrec
-  * Pierre Fréneau
+  * [Antoine Le Peutrec] (https://github.com/alepeutrec)
+  * [Pierre Fréneau] (https://github.com/pfreneau)
 * DA
   * [Corentin Champion] (https://github.com/CorentinChn)
 * Référent technique
-  * Thomas Dalla France
+  * [Thomas Dalla Francesca] (https://github.com/Thomas-DALLA-FRANCESCA)
 * Chef d’équipe 
-  * Thomas Duchêne
+  * [Thomas Duchêne] (https://github.com/lepamplemousse)
 * Directeur projet
-  * Jean-François Jung
+  * [Jean-François Jung] (https://github.com/jf-jung)
