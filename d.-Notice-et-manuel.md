@@ -7,7 +7,9 @@ _Planning établi à titre informatif_
 * 5 octobre
   * Notice Checkstyle
   * Création des conventions de nommage
+  * Création de la documentation pour Maven
 * 12 octobre
+  * Création de la documentation pour Maven
   * Création de la méthodologie de travail
 * 19 octobre
 * 26 octobre
