@@ -25,6 +25,7 @@ Projet de client lourd dans le cadre de nos études
 * Business
   * [Antoine Le Peutrec] (https://github.com/alepeutrec)
   * [Pierre Fréneau] (https://github.com/pfreneau)
+  * [Michel Tomas] (https://github.com/superbiche)
 * DA
   * [Corentin Champion] (https://github.com/CorentinChn)
 * Référent technique
