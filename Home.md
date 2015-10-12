@@ -1,6 +1,7 @@
 # Projet CGL
 Projet de client lourd dans le cadre de nos études
 ## Infos divers
+Décalage du projet d'une journée à modifier ds le planning
 ### Langages et ressources
 * GUI : [JavaFX] (http://docs.oracle.com/javase/8/javase-clienttechnologies.htm "lien vers la doc")
 * Business : [Spring] (https://spring.io/docs "lien vers la doc")
